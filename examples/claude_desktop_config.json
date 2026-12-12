@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "datos-gov-co": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/pablo65973/datos-gov-co-mcp",
+        "datos-gov-co-mcp"
+      ],
+      "env": {
+        "SOCRATA_APP_TOKEN": ""
+      }
+    }
+  }
+}
